@@ -1,0 +1,15 @@
+PROPOSTA DE NOVO SITE - FACULDADES EST
+
+Abrir: clique duas vezes em index.html. Não precisa de internet nem de instalação.
+Apresentar: proposta.html mostra o antes e depois, o que muda e o que a EST precisa confirmar.
+
+Editar textos: fonte/paginas/*.html
+Editar cursos: fonte/cursos.json
+Depois de editar: python fonte/gerar.py  (refaz os arquivos .html da pasta principal)
+Visual e movimento: assets/css/site.css, assets/js/site.js e assets/js/orgao.js
+
+Botões de inscrição, WhatsApp e links para est.edu.br abrem os sistemas reais e precisam de internet.
+As páginas estão marcadas para não aparecer no Google. Retire a linha "robots" de fonte/base.html ao publicar.
+
+Créditos: fotos, logotipo e dados de est.edu.br. Fontes Alegreya e Figtree, licença SIL OFL.
+Música: Ein feste Burg, Lutero, harmonização de J. S. Bach, domínio público.
