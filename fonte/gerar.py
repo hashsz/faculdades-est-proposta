@@ -47,6 +47,7 @@ def monta(arq):
     for k in ('titulo', 'descricao'):
         s = s.replace('{{' + k + '}}', html.escape(meta[k]))
     s = s.replace('{{topo}}', meta.get('topo', '')).replace('{{scripts}}', ''.join(f'<script src="assets/js/{x}" defer></script>\n' for x in meta.get('scripts', [])))
+    s = s.replace('{{arquivo}}', '' if nome == 'index.html' else nome)
     s = re.sub(r'\{\{img:(.*?)\}\}', img, s)
     s = s.replace('{{inscreva}}', INSCREVA).replace('{{barras}}', BARRAS)
     atual = meta.get('menu', nome)
